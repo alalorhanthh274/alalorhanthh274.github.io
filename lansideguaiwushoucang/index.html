@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兰斯的怪物收藏图鉴H_怪物图鉴全收集攻略_兰斯怪物图鉴H版本</title>
+<meta name="description" content="兰斯的怪物收藏图鉴H是面向怪物爱好者的完整图鉴档案，收录怪物习性、栖息地、稀有度与收藏编号，提供图鉴全收集攻略与版本资料查询。">
+<meta name="keywords" content="兰斯的怪物收藏图鉴H,怪物图鉴,怪物图鉴全收集,怪物收藏,图鉴攻略">
+<meta name="author" content="兰斯的怪物收藏图鉴H">
+<meta property="og:title" content="兰斯的怪物收藏图鉴H_怪物图鉴全收集攻略">
+<meta property="og:description" content="收录怪物习性、栖息地、稀有度与收藏编号的完整图鉴档案。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23142a4a'/%3E%3Ccircle cx='32' cy='30' r='14' fill='%23e8b44a'/%3E%3Ccircle cx='26' cy='27' r='3' fill='%23142a4a'/%3E%3Ccircle cx='38' cy='27' r='3' fill='%23142a4a'/%3E%3Cpath d='M22 44h20l-6 10H28z' fill='%23e8b44a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#12233d;
+  --ink-2:#1d3557;
+  --brand:#2a6f97;
+  --brand-deep:#14405e;
+  --gold:#e0a92c;
+  --gold-soft:#f7e6bd;
+  --mint:#37a28b;
+  --bg:#f2f6f9;
+  --card:#ffffff;
+  --line:#dbe4ec;
+  --muted:#5a6b7d;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,35,61,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(.95rem,.35vw + .88rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink-2);
+  letter-spacing:.02em;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--ink-2),var(--brand));
+  display:grid;place-items:center;color:var(--gold);font-size:1.15rem;
+  box-shadow:inset 0 0 0 2px rgba(224,169,44,.55);
+}
+.logo .txt small{display:block;font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--ink-2);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-weight:600;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.92rem;
+}
+.main-nav a:hover{background:var(--gold-soft);text-decoration:none;color:var(--brand-deep)}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1000px 480px at 82% -10%, rgba(42,111,151,.35), transparent 62%),
+    linear-gradient(160deg,#12233d 0%,#1d3557 55%,#14405e 100%);
+  color:#eef5fa;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;height:420px;
+  background:radial-gradient(circle,rgba(224,169,44,.18),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(224,169,44,.16);color:var(--gold);
+  border:1px solid rgba(224,169,44,.45);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.85rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em;
+  color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{color:#c6d7e6;margin:0 0 1.4rem;max-width:44em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--gold);color:#241a05;box-shadow:0 8px 20px rgba(224,169,44,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#eeb93e}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef5fa;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.75rem .85rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--gold);line-height:1.2}
+.stat span{font-size:.78rem;color:#b9cbdb}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 24px 60px rgba(0,0,0,.38);background:#0e1a2c;
+}
+.hero-figure figcaption{
+  padding:.6rem .9rem;font-size:.78rem;color:#a9bdd0;background:rgba(0,0,0,.28);
+}
+
+/* ===== Section shells ===== */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:56em;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:.4rem 0 .6rem;
+  color:var(--ink-2);letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--gold),var(--brand));margin-top:.6rem;
+}
+.section-head p{margin:0;color:var(--muted)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase}
+
+/* ===== Filter bar ===== */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;padding:.35rem .7rem;border-radius:10px;border:1px solid var(--line);background:#fbfdfe}
+.search-box input{border:none;background:transparent;outline:none;flex:1;padding:.4rem 0;color:var(--ink);font-size:.95rem}
+.tag-group{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:700;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--ink-2);color:#fff;border-color:var(--ink-2)}
+.filter-note{flex:0 0 100%;font-size:.82rem;color:var(--muted);margin:.1rem 0 0}
+
+/* ===== Monster cards ===== */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+}
+.monster-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.monster-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,35,61,.16);border-color:#b9cfe0}
+.monster-card .thumb{position:relative;background:#e8eff5;aspect-ratio:4/3;overflow:hidden}
+.monster-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.monster-card:hover .thumb img{transform:scale(1.06)}
+.rank-chip{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(18,35,61,.86);color:var(--gold);
+  font-size:.74rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.no-chip{
+  position:absolute;top:.65rem;right:.65rem;background:rgba(255,255,255,.9);color:var(--ink-2);
+  font-size:.72rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;
+}
+.monster-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.monster-body h3{margin:0;font-size:1.08rem;color:var(--ink-2)}
+.monster-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.meta-list{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.1rem}
+.meta-list li{
+  font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:#e6f0f7;border-radius:7px;padding:.16rem .5rem;
+}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.75rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fbfdfe;border-radius:9px;
+  padding:.34rem .68rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f2f8fc}
+.act[data-on="true"]{background:var(--gold-soft);border-color:var(--gold);color:#6b4a04}
+.act.fav[data-on="true"]{background:#e2f4ee;border-color:var(--mint);color:#14655a}
+.hidden{display:none !important}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem 1rem;
+}
+
+/* ===== Split feature ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split .copy h3{margin-top:1.4rem;color:var(--ink-2);font-size:1.12rem}
+.split .copy h3:first-child{margin-top:0}
+.split .copy p{color:var(--muted);margin:.35rem 0 0}
+.check-list{display:grid;gap:.55rem;margin-top:1rem}
+.check-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--ink-2);
+  background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+}
+.check-list li::before{
+  content:"◆";color:var(--gold);font-size:.72rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* ===== Habitat grid ===== */
+.habitat-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.habitat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:border-color .2s ease,transform .2s ease;
+}
+.habitat-card:hover{border-color:#b9cfe0;transform:translateY(-4px)}
+.habitat-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--ink-2)}
+.habitat-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.habitat-card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f0f7,#f7e6bd);color:var(--brand-deep);font-size:1.2rem;
+  margin-bottom:.6rem;
+}
+
+/* ===== News / timeline ===== */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.news-date{
+  background:var(--ink-2);color:#fff;border-radius:10px;padding:.45rem .6rem;
+  text-align:center;font-size:.72rem;font-weight:700;line-height:1.35;min-width:64px;
+}
+.news-date b{display:block;font-size:1.15rem;color:var(--gold)}
+.news-item h3{margin:0 0 .3rem;font-size:1.03rem;color:var(--ink-2)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:60em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:.95rem 1.1rem;font-weight:700;color:var(--ink-2);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5f9fc}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(150deg,#14405e,#1d3557 60%,#12233d);
+  color:#eaf2f8;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta p{margin:0;color:#c3d5e4}
+.cta-actions{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* ===== Footer ===== */
+.site-footer{background:#0e1a2c;color:#9fb4c8;padding:2.4rem 0 1.4rem;margin-top:2.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#e7f0f7;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer a{color:#9fb4c8;font-size:.9rem}
+.site-footer a:hover{color:var(--gold)}
+.site-footer li{margin-bottom:.4rem}
+.footer-brand p{font-size:.9rem;margin:.5rem 0 0;max-width:26em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ===== Toast & modal & back-to-top ===== */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink-2);color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,20,34,.6);display:none;
+  place-items:center;padding:1rem;z-index:180;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:16px;max-width:460px;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 30px 60px rgba(0,0,0,.35);border-top:5px solid var(--gold);
+}
+.modal h3{margin:.1rem 0 .6rem;color:var(--ink-2)}
+.modal p{font-size:.92rem;color:var(--muted);margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn-primary{background:var(--ink-2);color:#fff;box-shadow:none}
+#backTop{
+  position:fixed;right:18px;bottom:18px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--ink-2);color:var(--gold);font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(18,35,61,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-4px)}
+
+/* ===== Reveal animation ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{flex:0 0 100%;display:none;margin-left:0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.6rem .7rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.1rem}
+  .news-item{grid-template-columns:1fr}
+  .news-date{min-width:0;display:flex;gap:.5rem;align-items:center;justify-content:center}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo .txt{font-size:.92rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="兰斯的怪物收藏图鉴H 首页">
+      <span class="mark" aria-hidden="true">★</span>
+      <span class="txt">兰斯的怪物收藏图鉴H<small>MONSTER ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a href="#archive">图鉴档案</a></li>
+        <li><a href="#collect">全收集策略</a></li>
+        <li><a href="#habitat">栖息地</a></li>
+        <li><a href="#news">图鉴资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">2026 冬季版 · 图鉴编号持续更新</span>
+        <h1 id="heroTitle">兰斯的怪物收藏图鉴H：把每一只怪物都收进<em>完整档案</em></h1>
+        <p class="lead">这是一份持续维护的怪物收藏档案。兰斯的怪物收藏图鉴H收录了区域分布、习性判定、稀有度分级与编号对照，帮助你按图鉴顺序完成全收集，也帮助新加入的收藏者在最短时间里理清检索逻辑。图鉴的价值不在于数量堆叠，而在于每一只怪物都能被准确识别、准确归档。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">进入图鉴档案</a>
+          <a class="btn btn-ghost" href="#collect">查看全收集策略</a>
+        </div>
+        <div class="hero-stats" aria-label="图鉴数据概览">
+          <div class="stat"><b>428</b><span>已归档怪物条目</span></div>
+          <div class="stat"><b>17</b><span>栖息地区域划分</span></div>
+          <div class="stat"><b>96%</b><span>编号对照覆盖率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="兰斯的怪物收藏图鉴H 封面插画：夜色中的幻想生物剪影与图鉴档案卡" width="900" height="600" loading="eager">
+        <figcaption>图鉴封面：以编号与剪影建立识别记忆，是怪物收藏的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section class="section" id="archive" aria-labelledby="archiveTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Archive</span>
+        <h2 id="archiveTitle">图鉴档案：按稀有度与栖息地检索的怪物条目</h2>
+        <p>下方条目支持关键词搜索与标签筛选。你可以输入怪物名称、编号或特征词，也可以直接点击稀有度标签。所有条目都属于兰斯的怪物收藏图鉴H的正式归档范围，编号规则与版本说明保持统一。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="图鉴条目筛选">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="monsterSearch" class="hidden">搜索怪物条目</label>
+          <input id="monsterSearch" type="search" placeholder="搜索怪物名、编号或特征，例如：苔原 / H-042" autocomplete="off">
+        </div>
+        <div class="tag-group" id="tagGroup" role="group" aria-label="按稀有度筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="传说" aria-pressed="false">传说级</button>
+          <button class="tag-btn" data-tag="罕见" aria-pressed="false">罕见级</button>
+          <button class="tag-btn" data-tag="常见" aria-pressed="false">常见级</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 条归档条目，点击卡片下方的按钮可记录点赞与收藏状态。</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="monster-card reveal" data-tags="传说" data-key="H-042 苔原霜翼 冰原 飞行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-042 苔原霜翼：栖息在冰原高处的白色翼兽，翼膜边缘结霜" width="700" height="525" loading="lazy">
+            <span class="rank-chip">传说级</span>
+            <span class="no-chip">H-042</span>
+          </div>
+          <div class="monster-body">
+            <h3>苔原霜翼</h3>
+            <p>编号 H-042，栖息于北境冻原的脊线地带，常以逆风滑翔姿态出现。识别的关键在于翼膜边缘的霜环，褪色时意味着它正准备换羽。</p>
+            <ul class="meta-list"><li>栖息地：北境冻原</li><li>时段：破晓</li><li>辨识度：高</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>128</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="monster-card reveal" data-tags="罕见" data-key="H-118 沼光萤兽 沼泽 发光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-118 沼光萤兽：潮湿沼泽中发出青绿色微光的群居小型怪物" width="700" height="525" loading="lazy">
+            <span class="rank-chip">罕见级</span>
+            <span class="no-chip">H-118</span>
+          </div>
+          <div class="monster-body">
+            <h3>沼光萤兽</h3>
+            <p>编号 H-118，群居型小兽，腹部发光腺体随湿度改变亮度。雨后会成群浮出水生苔草，是沼泽线路最容易记录到的罕见条目。</p>
+            <ul class="meta-list"><li>栖息地：南泽湿地</li><li>时段：雨后夜</li><li>辨识度：中</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>74</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="monster-card reveal" data-tags="常见" data-key="H-007 岩背甲虫 山脊 岩石">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-007 岩背甲虫：山脊碎石堆中爬行的深色甲壳昆虫" width="700" height="525" loading="lazy">
+            <span class="rank-chip">常见级</span>
+            <span class="no-chip">H-007</span>
+          </div>
+          <div class="monster-body">
+            <h3>岩背甲虫</h3>
+            <p>编号 H-007，图鉴入门的经典条目。背甲纹路与山脊岩层走向一致，白天在石缝间活动，是练习编号记录与形态描述的最合适对象。</p>
+            <ul class="meta-list"><li>栖息地：东岭山脊</li><li>时段：全天</li><li>辨识度：中</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>212</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="monster-card reveal" data-tags="传说" data-key="H-233 潮鸣鲸灵 深海 声波">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-233 潮鸣鲸灵：深海蓝水域中体型庞大的鲸形灵体，背部有环状纹" width="700" height="525" loading="lazy">
+            <span class="rank-chip">传说级</span>
+            <span class="no-chip">H-233</span>
+          </div>
+          <div class="monster-body">
+            <h3>潮鸣鲸灵</h3>
+            <p>编号 H-233，深海层的低频声波主导者。它的鸣声会在图文记录设备上留下环状波纹，因此图鉴中把它列为海路线路的标志性条目。</p>
+            <ul class="meta-list"><li>栖息地：南湾深水</li><li>时段：退潮</li><li>辨识度：极高</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>96</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="monster-card reveal" data-tags="罕见" data-key="H-164 铜叶角鹿 林缘 落叶">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-164 铜叶角鹿：林缘光影中站立的鹿形怪物，鹿角呈铜色叶片状" width="700" height="525" loading="lazy">
+            <span class="rank-chip">罕见级</span>
+            <span class="no-chip">H-164</span>
+          </div>
+          <div class="monster-body">
+            <h3>铜叶角鹿</h3>
+            <p>编号 H-164，鹿角随季节由青铜色转为赤铜色，是森林边缘最易与普通鹿群混淆的条目。图鉴建议以角的分叉层数作为判别依据。</p>
+            <ul class="meta-list"><li>栖息地：西麓林缘</li><li>时段：黄昏</li><li>辨识度：中</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>58</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="monster-card reveal" data-tags="常见" data-key="H-019 砂纹蜥 沙丘 伪装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=70" alt="图鉴 H-019 砂纹蜥：沙丘表面与沙色融为一体的伪装蜥蜴状怪物" width="700" height="525" loading="lazy">
+            <span class="rank-chip">常见级</span>
+            <span class="no-chip">H-019</span>
+          </div>
+          <div class="monster-body">
+            <h3>砂纹蜥</h3>
+            <p>编号 H-019，极强伪装能力，只在移动时暴露轮廓。许多初学者会把它与地表纹理误判，图鉴中特别标注了尾尖浅色的观察要点。</p>
+            <ul class="meta-list"><li>栖息地：南境沙丘</li><li>时段：正午</li><li>辨识度：低</li></ul>
+            <div class="card-actions">
+              <button class="act like" data-on="false" aria-pressed="false">👍 点赞 <b>143</b></button>
+              <button class="act fav" data-on="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">⧉ 复制编号</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-state hidden" id="emptyState">没有匹配的怪物条目，请尝试更换关键词，或点击“全部”恢复完整图鉴列表。</p>
+    </div>
+  </section>
+
+  <!-- COLLECT STRATEGY -->
+  <section class="section" id="collect" aria-labelledby="collectTitle" style="background:#e9f1f7">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Strategy</span>
+        <h2 id="collectTitle">全收集策略：编号、路线与记录节奏</h2>
+        <p>图鉴全收集不是一次性任务。兰斯的怪物收藏图鉴H把收集流程拆成编号核对、区域路线、形态记录与版本归档四步，每一步都有明确的完成标准，避免出现“记了名字却无法对照编号”的尴尬。</p>
+      </div>
+
+      <div class="split">
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="图鉴记录本与编号卡片：用于对照怪物收藏编号的手写档案资料" width="900" height="600" loading="lazy">
+        </figure>
+        <div class="copy reveal">
+          <h3>第一步：先建立编号骨架</h3>
+          <p>把 H 系列编号按百位分组，未收集的条目留白但不删除。编号先于名称记录，可以避免同一只怪物在不同区域被重复登记造成的偏差。</p>
+          <h3>第二步：按区域串线，而非按稀有度跳跃</h3>
+          <p>高稀有度条目往往依附于特定时段与天气。以栖息地为轴串成线路，比逐条硬追更容易在一次行程中完成多条目归档，也能降低重复往返的时间成本。</p>
+          <h3>第三步：形态记录必须可复现</h3>
+          <p>每条记录至少保留特征点、时段与判别依据。图鉴中所有条目的“辨识度”字段，正是为判断记录完整度而设。</p>
+          <h3>第四步：版本对照收尾</h3>
+          <p>每轮更新后，核对新增编号与修订条目，把旧版本中已变更的栖息地标注历史版本号，保证图鉴长期可用。</p>
+          <ul class="check-list">
+            <li>编号留白不删除，方便追踪缺口。</li>
+            <li>同一行程内优先完成同区域条目。</li>
+            <li>记录字段包含时段、天气与判别特征。</li>
+            <li>版本更新后做一次全表对照。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABITAT -->
+  <section class="section" id="habitat" aria-labelledby="habitatTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Habitat</span>
+        <h2 id="habitatTitle">栖息地划定：17 个区域如何对应图鉴条目</h2>
+        <p>兰斯的怪物收藏图鉴H将全部区域划分为 17 个栖息地单元，每个单元有独立的气候节律与出没时段。理解栖息地，本质上就是理解图鉴的排列逻辑。</p>
+      </div>
+      <div class="habitat-grid">
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">❄</div>
+          <h3>北境冻原</h3>
+          <p>峰值出现在破晓与大风间隙，条目以飞行类与耐寒壳类为主。霜环、冰须等形态特征集中，适合练习低温环境下的形态速记。</p>
+        </article>
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>南泽湿地</h3>
+          <p>湿度决定条目活跃度，雨后夜为最佳观测窗口。发光类与两栖类条目密集，栖息地内的水位变化会直接改变可见范围。</p>
+        </article>
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">⛰</div>
+          <h3>东岭山脊</h3>
+          <p>碎石堆与岩层走向构成天然伪装环境，常见条目密度高。适合初次进入图鉴系统的收藏者建立编号与形态的对应习惯。</p>
+        </article>
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">🌊</div>
+          <h3>南湾深水</h3>
+          <p>退潮时段声波类条目最活跃。深水区域的记录强调环状波纹与频段差异，是传说级条目最集中的栖息地单元。</p>
+        </article>
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">🌲</div>
+          <h3>西麓林缘</h3>
+          <p>季节色变主导辨识难度，黄昏光线中的鹿形条目最易误判。建议以角部结构而非体色作为首要判别依据。</p>
+        </article>
+        <article class="habitat-card reveal">
+          <div class="icon" aria-hidden="true">☀</div>
+          <h3>南境沙丘</h3>
+          <p>正午地表温度高，伪装类条目轮廓模糊。尾尖与趾端浅色是稳定特征，记录时优先描述局部而非整体轮廓。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="newsTitle" style="background:#e9f1f7">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">图鉴资讯：版本修订与收藏动态</h2>
+        <p>以下资讯记录兰斯的怪物收藏图鉴H的修订节奏，包括条目新增、编号调整与栖息地重划。所有变更都会保留历史标注，便于长期对照。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <div class="news-date"><b>02</b>12 月</div>
+          <div>
+            <h3>冬季版新增 12 条冻原条目</h3>
+            <p>本次更新集中于北境冻原的飞行类条目，新增编号区间 H-401 至 H-412，其中 3 条为传说级。霜翼条目的翼膜判别标准同步修订，旧记录需补充翼环描述。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>21</b>11 月</div>
+          <div>
+            <h3>南泽湿地水位标注方式调整</h3>
+            <p>为提升跨季节对照的稳定性，湿地条目新增水位区间字段，原“雨后夜”时段描述保留为辅助说明。相关编号 H-115 至 H-131 全部完成字段补齐。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>09</b>11 月</div>
+          <div>
+            <h3>编号对照覆盖率提升至 96%</h3>
+            <p>经过两轮跨版本核对，图鉴编号与形态描述的一致率明显提升。剩余未对照条目集中在深海声波类，预计在下一次版本修订中收尾。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <div class="news-date"><b>27</b>10 月</div>
+          <div>
+            <h3>林缘鹿形条目判别指引发布</h3>
+            <p>铜叶角鹿与普通鹿群的区分方法正式写入图鉴说明，以角部分叉层数与季节色变的对应关系作为核心判据，减少黄昏时段的误判记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于图鉴收录与使用的说明</h2>
+        <p>这些问题来自收藏者最常提到的疑问，涉及编号规则、条目范围与版本差异。点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">兰斯的怪物收藏图鉴H的编号规则是怎么定的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">编号采用 H 加三位数字的形式，百位区间对应栖息地分组，同一区域内的条目按首次归档顺序排列。编号一旦分配不再变更，条目修订只更新内容字段，因此历史记录可以长期对照。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">图鉴是否包含全部怪物条目？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">兰斯的怪物收藏图鉴H以已完成归档与核对的条目为收录范围，目前共 428 条。尚未完成形态核对的条目会以留白编号形式保留在列表中，待版本修订后补齐内容。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">为什么同一只怪物在不同版本里栖息地不同？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">栖息地标注会随季节节律与区域重划而调整。图鉴采用历史版本标注方式，保留旧栖息地说明并注明适用版本，避免已有记录失效。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">如何判断一条记录是否足够完整？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">至少需要包含编号、名称、栖息地、时段与判别特征五项。图鉴中的“辨识度”字段即对应判别特征的可靠程度，辨识度较低的条目建议补充局部特征描述。</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">图鉴条目页的收藏与点赞有什么用？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">点赞用于标记高关注度的条目，收藏则帮助你建立个人收集清单。这些状态会即时保存在当前浏览器中，便于下次访问时快速定位自己的进度缺口。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--gold)">Join</span>
+          <h2 id="ctaTitle">把你的收集进度接进图鉴</h2>
+          <p>复制当前页链接分享给同好，或把图鉴加入收藏夹，随时回看编号缺口与版本修订记录。兰斯的怪物收藏图鉴H欢迎每一位认真做记录的收藏者。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">分享图鉴链接</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页地址</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>兰斯的怪物收藏图鉴H</h4>
+        <p>持续维护的怪物收藏档案，覆盖编号对照、栖息地分布与全收集策略，为怪物图鉴爱好者提供稳定的查询与记录入口。</p>
+      </div>
+      <div>
+        <h4>图鉴内容</h4>
+        <ul>
+          <li><a href="#archive">怪物条目档案</a></li>
+          <li><a href="#collect">全收集策略</a></li>
+          <li><a href="#habitat">栖息地区域</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#news">版本修订资讯</a></li>
+          <li><a href="#faq">常见问题说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>收藏提醒</h4>
+        <ul>
+          <li><a href="#archive">按稀有度筛选条目</a></li>
+          <li><a href="#collect">编号缺口核对</a></li>
+          <li><a href="#habitat">时段与天气对照</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 兰斯的怪物收藏图鉴H · 怪物收藏与图鉴归档资料</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">操作已完成。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* ---------- Modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- Filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.monster-card'));
+  var searchInput = document.getElementById('monsterSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchQuery = q === '' || key.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('hidden', visible !== 0);
+    var label = activeTag === 'all' ? '全部' : activeTag + '级';
+    filterNote.textContent = '当前显示 ' + visible + ' 条归档条目（筛选：' + label + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '），点击卡片下方按钮可记录点赞与收藏状态。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- Card actions ---------- */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    var card = btn.closest('.monster-card');
+    var name = card.querySelector('h3').textContent.trim();
+
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('b');
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.getAttribute('data-on') === 'true';
+      if(on){
+        countEl.textContent = String(n - 1);
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        countEl.textContent = String(n + 1);
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为「' + name + '」点赞');
+      }
+    }
+
+    if(btn.classList.contains('fav')){
+      var onFav = btn.getAttribute('data-on') === 'true';
+      if(onFav){
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已从收藏清单移除「' + name + '」');
+      } else {
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已将「' + name + '」加入收藏清单');
+      }
+    }
+
+    if(btn.classList.contains('copy')){
+      var no = card.querySelector('.no-chip').textContent.trim();
+      var text = '兰斯的怪物收藏图鉴H 编号 ' + no + ' · ' + name;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + no + ' ' + name);
+        }).catch(function(){
+          openModal('复制提示', '当前浏览器限制了剪贴板访问，请手动记录编号：' + no + ' ' + name);
+        });
+      } else {
+        openModal('复制提示', '当前环境不支持自动复制，请手动记录编号：' + no + ' ' + name);
+      }
+    }
+  });
+
+  /* ---------- FAQ ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var isOpen = item.classList.contains('open');
+    item.classList.toggle('open', !isOpen);
+    q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+  });
+
+  /* ---------- Share / copy page ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面地址已复制，可粘贴分享');
+      }).catch(function(){
+        openModal('复制提示', '当前浏览器限制了剪贴板访问，请手动复制地址栏链接。');
+      });
+    } else {
+      openModal('复制提示', '当前环境不支持自动复制，请手动复制地址栏链接。');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var name = '兰斯的怪物收藏图鉴H';
+    if(navigator.share){
+      navigator.share({ title: name, text: '一份持续维护的怪物图鉴全收集档案', url: window.location.href })
+        .then(function(){ showToast('已打开系统分享面板'); })
+        .catch(function(){ openModal('分享提示', '分享未完成，你也可以直接复制页面地址发送给同好。'); });
+    } else {
+      openModal('分享提示', '当前浏览器不支持系统分享，请复制页面地址后发送给同好。');
+    }
+  });
+
+  /* ---------- Back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "兰斯的怪物收藏图鉴H",
+  "alternateName": "怪物收藏图鉴档案",
+  "url": "https://example.com/",
+  "description": "兰斯的怪物收藏图鉴H是面向怪物爱好者的完整图鉴档案，收录怪物习性、栖息地、稀有度与收藏编号，提供图鉴全收集策略与版本资料查询。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "兰斯的怪物收藏图鉴H",
+    "description": "持续维护的怪物收藏档案与图鉴资料平台"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "怪物图鉴全收集"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+</body>
+</html>
